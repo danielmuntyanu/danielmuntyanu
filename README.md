@@ -1,14 +1,23 @@
+[English] 
+
 # Hi there! 👋
 
-I'm a **Full Stack Developer** passionate about building modern and efficient web applications.
+My name is Danyil Muntianu. I'm a **Full Stack Developer** passionate about building modern and efficient web applications.
 
 ## 🛠 Tech Stack
 
-- **Python** — Backend, automation, data processing
-- **Next.js** — React framework (frontend & full-stack)
-- **JavaScript / TypeScript**
-- **HTML & CSS** — Modern styling (Tailwind, SCSS, etc.)
-- **SQL** — Databases (PostgreSQL, MySQL)
+<!-- Python -->
+<img height="60" src="https://img.icons8.com/color/2x/python.png" alt="Python"/> &nbsp;
+<!-- Next.js -->
+<img height="60" src="https://img.icons8.com/color/2x/nextjs.png" alt="Next.js"/> &nbsp;
+<!-- JavaScript -->
+<img height="60" src="https://img.icons8.com/color/2x/javascript.png" alt="JavaScript"/> &nbsp;
+<!-- HTML -->
+<img height="60" src="https://img.icons8.com/color/2x/html-5.png" alt="HTML"/> &nbsp;
+<!-- CSS -->
+<img height="60" src="https://img.icons8.com/color/2x/css3.png" alt="CSS"/> &nbsp;
+<!-- SQL -->
+<img height="60" src="https://img.icons8.com/color/2x/sql.png" alt="SQL"/> &nbsp;
 
 ---
 
@@ -20,20 +29,26 @@ I'm a **Full Stack Developer** passionate about building modern and efficient we
 - **LinkedIn:** [linkedin.com/in/danyil_muntianu](https://linkedin.com/in/danyil_muntianu)
 
 ---
+[Español] 
 
----
+# ¡Hola! 👋
 
-## ¡Hola! 👋
-
-Soy **Desarrollador Full Stack** apasionado por crear aplicaciones web modernas y eficientes.
+Me llamo Danyil Muntianu. Soy **Desarrollador Full Stack** apasionado por crear aplicaciones web modernas y eficientes.
 
 ## 🛠 Stack Tecnológico
 
-- **Python** — Backend, automatización, procesamiento de datos
-- **Next.js** — Framework de React (frontend y full-stack)
-- **JavaScript / TypeScript**
-- **HTML & CSS** — Estilos modernos (Tailwind, SCSS, etc.)
-- **SQL** — Bases de datos (PostgreSQL, MySQL)
+<!-- Python -->
+<img height="60" src="https://img.icons8.com/color/2x/python.png" alt="Python"/> &nbsp;
+<!-- Next.js -->
+<img height="60" src="https://img.icons8.com/color/2x/nextjs.png" alt="Next.js"/> &nbsp;
+<!-- JavaScript -->
+<img height="60" src="https://img.icons8.com/color/2x/javascript.png" alt="JavaScript"/> &nbsp;
+<!-- HTML -->
+<img height="60" src="https://img.icons8.com/color/2x/html-5.png" alt="HTML"/> &nbsp;
+<!-- CSS -->
+<img height="60" src="https://img.icons8.com/color/2x/css3.png" alt="CSS"/> &nbsp;
+<!-- SQL -->
+<img height="60" src="https://img.icons8.com/color/2x/sql.png" alt="SQL"/> &nbsp;
 
 ---
 
@@ -49,22 +64,5 @@ Soy **Desarrollador Full Stack** apasionado por crear aplicaciones web modernas 
 Thank you for visiting! ✨  
 Open to new opportunities and collaborations.
 
----
-
 ¡Gracias por visitar! ✨  
 Abierto a nuevas oportunidades y colaboraciones.
-
-<!--
-**danielmuntyanu/danielmuntyanu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
